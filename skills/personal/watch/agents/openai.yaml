@@ -1,0 +1,3 @@
+interface:
+  display_name: "Watch"
+  short_description: "Watch a video from a URL or local file and answer questions about it"
